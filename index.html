@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="How food spending in the UK has changed at home and when eating out."
+    />
+    <title>The Guardian | Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Source+Serif+4:wght@400;500;600&family=Noto+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style2.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="mast-inner">
+        <div class="mast-top">
+          <nav class="main-nav" aria-label="Main navigation">
+            <a href="#news">News</a>
+            <a href="#opinion">Opinion</a>
+            <a href="#sport">Sport</a>
+            <a href="#culture">Culture</a>
+            <a class="active" href="#lifestyle">Lifestyle</a>
+            <button class="menu">☰</button>
+          </nav>
+          <a class="brand" href="#top" aria-label="The Guardian"
+            ><span>The</span><span>Guardian</span></a
+          >
+          <div class="edition">UK v</div>
+        </div>
+        <nav class="subnav" aria-label="Lifestyle sections">
+          <a href="#fashion">Fashion</a
+          ><a href="#food"><strong> Food</strong></a
+          ><a href="#recipes">Recipes</a> <a href="#love">Love &amp; sex</a
+          ><a href="#health">Health &amp; fitness</a>
+          <a href="#home">Home &amp; garden</a><a href="#women">Women</a
+          ><a href="#men">Men</a> <a href="#family">Family</a
+          ><a href="#travel">Travel</a><a href="#money">Money</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page" id="top">
+      <section class="hero" id="food" aria-labelledby="article-title">
+        <div class="section-name">Food</div>
+        <div class="headline">
+          <h1 id="article-title">
+            The changing cost of eating in Britain: from the kitchen table to
+            eating out
+          </h1>
+          <p class="standfirst">
+            Food spending has risen over two decades, but the balance between
+            eating at home and eating out has changed dramatically – especially
+            during the Covid-19 pandemic.
+          </p>
+        </div>
+        <figure class="hero-image">
+          <img
+            src="image/food2.avif"
+            alt="A selection of everyday food laid out on a kitchen table"
+          />
+        </figure>
+      </section>
+
+      <article class="article">
+        <div class="article-main">
+          <p class="intro">
+            Food is an essential part of everyday life and a regular expense for
+            households across Britain. But how people spend their money on food
+            has changed over time. Government figures reveal how weekly spending
+            on food and non-alcoholic drinks has evolved, comparing purchases
+            for consumption at home with meals and drinks consumed outside the
+            home.
+          </p>
+          <p>
+            Over the past two decades, the amount spent on food bought for the
+            home has increased steadily. Spending on food and non-alcoholic
+            drinks outside the home has also risen over the longer term, but at
+            a slower pace. The two categories followed very different paths
+            during the pandemic, when restrictions dramatically changed where
+            people could eat.
+          </p>
+
+          <h2>Food spending has steadily increased</h2>
+          <p>
+            In 2001–02, people in the UK spent an average of £19.08 per week on
+            food and non-alcoholic drinks for household supplies. By 2024–25,
+            this had risen to £33.63. That represents an increase of around 76%
+            over the period.
+          </p>
+          <p>
+            Spending on food and non-alcoholic drinks consumed outside the home
+            also increased, from £7.05 per person per week in 2001–02 to £9.87
+            in 2024–25 – a rise of around 40%. Although both categories became
+            more expensive in monetary terms, purchases for the home remained
+            the larger part of weekly food expenditure.
+          </p>
+
+          <section class="data-section" aria-labelledby="chart-heading">
+            <div class="chart-heading">
+              <p class="chart-kicker">UK FOOD SPENDING</p>
+              <h2 id="chart-heading">How weekly food spending has changed</h2>
+              <p class="chart-subtitle">
+                Average household expenditure per person per week, in pence.
+                Alcoholic drinks are excluded.
+              </p>
+            </div>
+
+            <div class="chart-dashboard">
+              <div class="chart-stats">
+                <div class="stat-card stat-home">
+                  <span class="stat-label">AT HOME · 2024–25</span>
+                  <strong class="stat-number" data-count="3362.5">3,363</strong>
+                  <span class="stat-unit">pence per person / week</span>
+                  <span class="stat-change">+76% since 2001–02</span>
+                </div>
+                <div class="stat-card stat-out">
+                  <span class="stat-label">EATING OUT · 2024–25</span>
+                  <strong class="stat-number" data-count="987.4">987</strong>
+                  <span class="stat-unit">pence per person / week</span>
+                  <span class="stat-change">+40% since 2001–02</span>
+                </div>
+                <div class="stat-card stat-gap">
+                  <span class="stat-label">THE SPENDING GAP</span>
+                  <strong class="stat-number" data-count="2375.1">2,375</strong>
+                  <span class="stat-unit">pence per person / week</span>
+                  <span class="stat-change"
+                    >At home compared with eating out</span
+                  >
+                </div>
+              </div>
+
+              <div class="chart-toolbar">
+                <div class="filter-control">
+                  <label for="periodFilter">EXPLORE THE PERIOD</label>
+                  <select id="periodFilter">
+                    <option value="all">All years · 2001–02 to 2024–25</option>
+                    <option value="before">
+                      Before the pandemic · to 2019–20
+                    </option>
+                    <option value="pandemic">
+                      Pandemic and recovery · 2020–25
+                    </option>
+                  </select>
+                </div>
+                <div class="chart-actions">
+                  <button
+                    class="tool-button"
+                    id="chartTypeButton"
+                    type="button"
+                    aria-pressed="false"
+                  >
+                    <span aria-hidden="true">▥</span> Show bars
+                  </button>
+                  <button
+                    class="tool-button tool-reset"
+                    id="resetChartButton"
+                    type="button"
+                  >
+                    Reset
+                  </button>
+                </div>
+              </div>
+
+              <div class="series-toggles" aria-label="Choose data series">
+                <button
+                  class="series-toggle is-active"
+                  data-series="0"
+                  type="button"
+                >
+                  <span class="series-dot dot-home"></span> Food at home
+                </button>
+                <button
+                  class="series-toggle is-active"
+                  data-series="1"
+                  type="button"
+                >
+                  <span class="series-dot dot-out"></span> Eating out
+                </button>
+              </div>
+
+              <div class="graphique-container">
+                <canvas
+                  id="monGraphique"
+                  role="img"
+                  aria-label="Interactive chart comparing weekly spending per person on food and non-alcoholic drinks at home and outside the home in the UK from 2001–02 to 2024–25."
+                ></canvas>
+              </div>
+
+              <div class="timeline-control">
+                <div class="timeline-labels">
+                  <label for="yearSlider">MOVE THROUGH THE YEARS</label
+                  ><output id="yearOutput" for="yearSlider">2001–02</output>
+                </div>
+                <input
+                  id="yearSlider"
+                  type="range"
+                  min="0"
+                  max="24"
+                  value="0"
+                  step="1"
+                  aria-label="Choose a year to inspect"
+                />
+                <div class="timeline-ends">
+                  <span>2001–02</span><span>2024–25</span>
+                </div>
+              </div>
+              <div id="chartInsight" class="chart-insight" aria-live="polite">
+                <span class="insight-eyebrow">YEAR IN FOCUS</span>
+              </div>
+              <p class="chart-hint">
+                Hover over the chart, click a year or move the slider. You can
+                also hide a category to focus on the other one.
+              </p>
+            </div>
+            <p class="chart-source">
+              Source: UK Government, Family Food datasets (2001–02 to 2024–25).
+              Categories: cat105 (food and non-alcoholic drinks for household
+              supplies) and eo90002 (food and non-alcoholic drinks consumed
+              outside the home). Figures are average weekly expenditure per
+              person, expressed in pence.
+            </p>
+          </section>
+
+          <figure>
+            <img
+              src="image/food.avif"
+              alt="Food prepared at home, illustrating household food purchases"
+              loading="lazy"
+            />
+            <figcaption>
+              Food bought for household supplies accounts for the larger of the
+              two spending categories throughout the period shown. Photograph:
+              illustrative image.
+            </figcaption>
+          </figure>
+
+          <h3>Covid-19: a turning point in eating habits</h3>
+          <p>
+            The pandemic marked a major break in the figures. In 2019–20, weekly
+            spending on food and non-alcoholic drinks outside the home stood at
+            £11.75 per person. In 2020–21, it fell to just £2.70, a drop of
+            around 77%.
+          </p>
+          <p>
+            At the same time, spending on food for household supplies rose from
+            £28.83 to £31.56 per person per week. This shift coincided with
+            restrictions that limited opportunities to eat out and encouraged
+            people to spend more on food at home. The figures illustrate how
+            strongly the pandemic disrupted the balance between the two types of
+            spending.
+          </p>
+
+          <h2>A recovery, but not a return to the past</h2>
+          <p>
+            Spending outside the home gradually increased again after 2020–21.
+            By 2024–25, it had reached £9.87 per person per week. This is a
+            significant recovery from the pandemic low, but it remains below the
+            £11.75 recorded in 2019–20.
+          </p>
+          <p>
+            The share of spending devoted to eating out also tells an
+            interesting story. It represented around 29% of the combined
+            expenditure in 2019–20, before falling to less than 8% in 2020–21.
+            In 2024–25, it had recovered to around 23%. Purchases for
+            consumption at home therefore continue to represent a larger share
+            of the two categories.
+          </p>
+
+          <h2>What do the figures tell us about household budgets?</h2>
+          <p>
+            The data shows that reported food expenditure has increased over the
+            past two decades, particularly for food bought to be consumed at
+            home. However, the figures do not necessarily mean that people are
+            buying more food. All amounts are expressed in nominal pounds and
+            have not been adjusted for inflation. Part of the increase may
+            therefore reflect changes in prices.
+          </p>
+          <p>
+            The figures are averages per person per week and are based on
+            recorded purchases. The survey notes that some purchases may be
+            underreported, including additional purchases and food consumed
+            outside the home. The data should therefore be read as an indication
+            of reported spending, rather than a complete measure of everything
+            people eat or how affordable food is.
+          </p>
+          <p>
+            Overall, the balance between eating at home and eating out has
+            changed considerably. While spending on both categories has
+            increased over the long term, the pandemic caused a sharp shift
+            towards food consumed at home. Even after the recovery, the share
+            spent outside the home has not returned to its pre-pandemic level.
+          </p>
+        </div>
+
+        <p class="article-meta">
+          <strong>Timéo Heritier</strong><br />Wed 25 Nov 2026 · Food
+        </p>
+      </article>
+
+      <section class="related">
+        <h2>More from Food</h2>
+        <div class="related-grid">
+          <article class="related-card">
+            <b>Recipes for every season</b
+            ><span>Ideas and inspiration from the Guardian Food team</span>
+          </article>
+          <article class="related-card">
+            <b>Discover the latest food stories</b
+            ><span>Features, interviews and restaurant reviews</span>
+          </article>
+          <article class="related-card">
+            <b>More sweet things</b
+            ><span>Cakes, desserts and baking inspiration</span>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="guardian-footer">
+      <div class="footer-top">
+        <a href="#top" class="footer-logo">
+          <span>The</span>
+          <span>Guardian</span>
+        </a>
+
+        <a href="#top" class="back-to-top">
+          Back to top
+          <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Explore</h3>
+          <a href="#food">Food</a>
+          <a href="#top">Lifestyle</a>
+          <a href="#top">News</a>
+          <a href="#top">Culture</a>
+        </div>
+
+        <div class="footer-section">
+          <h3>About this article</h3>
+          <a href="#chart-heading">Food spending data</a>
+          <a href="#chart-heading">Interactive chart</a>
+          <a href="#top">Back to article</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/graphique.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
